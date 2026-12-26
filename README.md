@@ -1,5 +1,7 @@
 # OpsPulse — Smart DevOps Incident Tracker
 
+**Live demo:** https://opspulse-devops-incident-tracker.onrender.com — click **Try Demo** for one-click access with sample data. (Free Render instance may take ~50 seconds to wake up on first load.)
+
 OpsPulse helps a small DevOps team decide which production incident needs attention first. Every incident gets a clear **0–100 urgency score** with plain-English reasons, an SLA deadline, an owner, and suggested first checks — so triage takes seconds, not a meeting.
 
 **Demo:** run locally (steps below) and click **Try Demo** — one click loads a demo account with 8 realistic sample incidents. Demo credentials after seeding: `demo@opspulse.dev` / `Demo@123`.
