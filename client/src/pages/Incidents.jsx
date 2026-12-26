@@ -193,7 +193,7 @@ export default function Incidents() {
           </form>
         </div>
 
-        <div className="bg-white rounded-xl border border-gray-200 p-4 shadow-sm">
+        <div className="bg-white rounded-xl border border-gray-200 p-4 shadow-sm lg:col-span-2">
           <h2 className="text-base font-semibold text-gray-900 mb-4">Incidents List</h2>
           {incidents.items.length > 0 ? (
             <div className="space-y-4">
