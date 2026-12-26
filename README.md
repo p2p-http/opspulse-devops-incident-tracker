@@ -148,4 +148,3 @@ I used Frigga's Code0 extension for 5 development activities. For each one I ver
 
 ---
 
-Built by Onkar Dhotarkar as a MERN-stack assessment project.
