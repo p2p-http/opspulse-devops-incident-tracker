@@ -228,12 +228,6 @@ export default function Dashboard() {
           <p className="text-gray-500 text-sm py-6 text-center">No incidents yet.</p>
         )}
       </div>
-
-      {/* Badges usage demo (also shows SeverityBadge/StatusBadge availability) */}
-      <div className="hidden">
-        <SeverityBadge severity="Critical" />
-        <StatusBadge status="Open" />
-      </div>
     </Layout>
   );
 }
