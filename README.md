@@ -114,13 +114,14 @@ Manually tested end-to-end in the browser against MongoDB Atlas:
 - Search/filter UI and overdue SLA highlighting on the incidents list
 - Production build passes: `cd client && npm run build`
 - Backend files syntax-checked with `node --check`; seed script verified against Atlas
+- Automated urgency-score tests pass: `cd server && npm test` (4 tests — critical/overdue scoring, high/in-progress scoring, resolved cap, category suggested checks)
 
 ## Known limitations
 
 - Single-user ownership model: no team invites, roles or sharing yet
 - No email/Slack notifications on SLA breach
 - Urgency score is rule-based by design (transparent), not ML-based
-- No automated test suite yet; testing was manual end-to-end as listed above
+- Automated tests currently cover the urgency utility; API/UI testing was manual end-to-end as listed above
 - Frontend bundle is large because of Recharts (build shows a chunk-size warning)
 
 ## How I used Code0 (CodeZero VS Code extension)
@@ -143,7 +144,7 @@ I used Frigga's Code0 extension for 5 development activities. For each one I ver
 
 - Team invites with roles and shared incident boards
 - Email/Slack alerts when an SLA is about to breach
-- Automated API tests and CI
+- Broader automated API/UI tests and CI
 - Incident timeline export and SLA breach reports
 
 ---
